@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vi jobbar på det – SOD</title>
+<meta name="description" content="SOD:s hemsida är inte klar än. Vi jobbar på det.">
+<meta name="theme-color" content="#1a6bbf">
+<link rel="icon" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+<style>
+  :root { --blue: #1a6bbf; --blue-deep: #1762b1; --navy: #0d2d6e; --yellow: #f5c000; }
+  * { box-sizing: border-box; margin: 0; }
+  html { background: var(--blue); -webkit-text-size-adjust: 100%; }
+  body {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: grid;
+    align-content: center;
+    justify-content: center;
+    grid-template-columns: minmax(0, 34rem);
+    padding: 2rem 1.25rem;
+    color: #fff;
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+    line-height: 1.5;
+  }
+  .bolt {
+    position: fixed;
+    z-index: -1;
+    top: -8vh;
+    left: 50%;
+    height: 116vh;
+    transform: translateX(-50%);
+    fill: var(--blue-deep);
+    pointer-events: none;
+  }
+  .logo { width: 4.5rem; height: 4.5rem; }
+  h1 {
+    margin-top: 1.5rem;
+    font-size: clamp(3rem, 15vw, 5.5rem);
+    font-weight: 900;
+    line-height: .95;
+    text-wrap: balance;
+    letter-spacing: -.02em;
+  }
+  p { margin-top: 1.25rem; font-size: 1.125rem; }
+  nav { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+  a {
+    flex: 1 1 12rem;
+    display: grid;
+    place-items: center;
+    min-height: 4rem;
+    padding: .75rem 1.25rem;
+    border-radius: 1rem;
+    background: var(--navy);
+    color: #fff;
+    font-size: 1.125rem;
+    font-weight: 700;
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+    transition: background-color .15s, color .15s;
+  }
+  a.main, a:active { background: var(--yellow); color: var(--navy); }
+  @media (hover: hover) {
+    a:hover { background: var(--yellow); color: var(--navy); }
+    a.main:hover { background: #fff; }
+  }
+  a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) { a { transition: none; } }
+</style>
+</head>
+<body>
+  <svg class="bolt" viewBox="62 30 133 196" aria-hidden="true"><path d="M148 30 138 107.5H195L100 226 117 140H62Z"/></svg>
+
+  <main>
+    <svg class="logo" viewBox="0 0 256 256" role="img" aria-label="SOD">
+      <rect width="256" height="256" rx="50" fill="#0d2d6e"/>
+      <rect x="10" y="10" width="236" height="236" rx="40" fill="#1a6bbf"/>
+      <path d="M148 30 138 107.5H195L100 226 117 140H62Z" fill="#f5c000"/>
+    </svg>
+    <h1>Vi jobbar på det</h1>
+    <p>Vår hemsida är inte klar än. Häng med på Discord så länge.</p>
+    <nav>
+      <a class="main" href="https://discord.com/invite/Pc8RAKdfwh">Gå med på Discord</a>
+      <a href="index.html">Alla våra länkar</a>
+    </nav>
+  </main>
+</body>
+</html>
